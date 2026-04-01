@@ -21,6 +21,10 @@ lto = true
 version = "*"
 features = ["serde"]
 
+[dependencies.dashmap]
+version = "*"
+features = ["inline"]
+
 [dependencies.hex]
 version = "*"
 
